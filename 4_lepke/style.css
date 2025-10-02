@@ -1,0 +1,12 @@
+body {
+    background-image: url('kepek/hatterem1.jpg');
+}
+
+
+#fotartalom {
+    background-color: #2f4f4e;
+    width: 600px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
